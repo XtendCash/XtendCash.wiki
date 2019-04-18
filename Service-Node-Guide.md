@@ -42,7 +42,7 @@ You will now be prompted to enter the password for the new user created. _Please
 
 `usermod -aG sudo snode`
 
-`su - snode`
+`su snode`
 
 Please close the session now and reopen. This time we will login to your VPS with the newly created user.
 Now that we have logged in with our new user, we will update the server packages. Please follow the code below
