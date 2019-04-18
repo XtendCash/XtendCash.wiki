@@ -109,6 +109,7 @@ Your daemon will now start the syncing process, we can now go on towards the nex
 
 This wallet should not be ran on your server. You should now download the CLI wallet.
 Windows: [https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-win64.zip](https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-win64.zip)
+
 Linux: [https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-linux64.tar.bz2](https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-linux64.tar.bz2)
 
 
