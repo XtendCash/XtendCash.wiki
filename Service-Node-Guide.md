@@ -77,7 +77,9 @@ First thing we want to do is to make sure that when the VPS gets restarted or it
 
 Now you need to copy the text below and paste it into your new file
 
-`[Unit]
+
+***
+[Unit]
 Description=xtendcashd service node
 After=network-online.target
 
@@ -89,7 +91,7 @@ Restart=always
 RestartSec=30s
 
 [Install]
-WantedBy=multi-user.target`
+WantedBy=multi-user.target
 
 
 **Please note:** You will need to change your username and location. Once completed you can save the file and exit(**CTRL+X -> Y -> ENTER.**)
@@ -131,3 +133,10 @@ The daemon will now give you a command to enter in your CLI wallet. You need to 
 `register_service_node 4294967292 T6TCCyDgjjbddtzwNGryRJ5HntgGYvqZTagBb2mtHhn7WWz7i5JDeqhFiHqu7ret56411ZJS7Thfeis718bVteBZ2UA6Y7G2d 4294967292 100.000000000 1535677391 ec3895ea70a4a91b5ec4b5e1df96a45e07046f1fb0123c754d98fb2d70f4529d 5bb35d7b8ab1acb943bc47913ada8f9d2e6d6e22264e57484a04c1bbfd461f0ee2e5435454cd9b7059b221eb506ce9ea4537ddd9faf1f1757e0ef611a41c0609`
 
 Copy the command above into your CLI wallet and enter. You are now staking!!! Congratulations!!
+***
+
+***
+
+***
+
+***
