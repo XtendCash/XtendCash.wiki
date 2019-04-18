@@ -77,7 +77,7 @@ First thing we want to do is to make sure that when the VPS gets restarted or it
 
 Now you need to copy the text below and paste it into your new file
 
-[Unit]
+`[Unit]
 Description=xtendcashd service node
 After=network-online.target
 
@@ -89,7 +89,7 @@ Restart=always
 RestartSec=30s
 
 [Install]
-WantedBy=multi-user.target
+WantedBy=multi-user.target`
 
 
 **Please note:** You will need to change your username and location. Once completed you can save the file and exit(**CTRL+X -> Y -> ENTER.**)
