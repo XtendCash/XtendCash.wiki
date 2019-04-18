@@ -64,3 +64,51 @@ Now that we have download the latest binaries, we need to extract it.
 You will now see the files being extracted. After it completed we will go to the extracted folder.
 
 `cd xtendcash-linux64`
+
+You can run the command `ls` to see if all files are extracted. We can now continue to the next step.
+
+# Step 4 - Run the service node daemon
+First thing we will want to do is make sure when the VPS gets restarted or goes down temporarily our service node starts up again. First we will create the service file.
+
+`sudo nano /etc/systemd/system/xtendcashd.service`
+
+Now you need to copy the text below and paste it into your new file
+
+`[Unit]`
+`Description=xtendcashd service node`
+`After=network-online.target`
+
+`[Service]`
+`Type=simple`
+`User=snode`
+`ExecStart=/home/snode/xtendcash/xtendcashd --non-interactive --service-node`
+`Restart=always`
+`RestartSec=30s`
+
+`[Install]`
+`WantedBy=multi-user.target`
+
+
+Please note that you will need to change your username and location. Once completed you can save the file and exit(**CTRL+X -> Y -> ENTER.**)
+
+You can now reload the systemd manager
+
+`sudo systemctl daemon-reload`
+
+Enable XtendCash service
+
+`sudo systemctl enable xtendcashd.service`
+
+Now start XtendCashd service
+
+`sudo systemctl start xtendcashd.service`
+
+Your daemon will now start the syncing process, we can now go on towards the next step.
+
+# Step 5 - Open your wallet
+
+This wallet should not be ran on your server. You should now download the CLI wallet.
+Windows: [https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-win64.zip](https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-win64.zip)
+Linux: [https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-linux64.tar.bz2](https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-linux64.tar.bz2)
+
+
