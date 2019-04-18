@@ -88,7 +88,7 @@ After=network-online.target
 [Service]
 Type=simple
 User=snode
-ExecStart=/home/snode/xtendcash/xtendcashd --non-interactive --service-node
+ExecStart=/home/snode/xtendcash-linux64/xtendcashd --non-interactive --service-node
 Restart=always
 RestartSec=30s
 
