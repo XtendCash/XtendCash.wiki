@@ -118,7 +118,7 @@ Linux: [https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcas
 
 By now you should have the right amount of the collateral in your wallet and have your wallet public address. You can find it by typing `address` in the CLI.
 
-# Step 6 - Service Node Registration 
+# Step 6 - Service node registration 
 
 If you are no longer logged in to your VPS server you should log in now. Please run the following command on your VPS to start registering your service node.
 
