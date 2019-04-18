@@ -20,7 +20,47 @@ We recommend the following server providers, however it's still your choice.
 
 Please note that these are just recommendations and we do not endorse any of the server providers. When Choosing your operating server please use Ubuntu 16.04 64 bit or Ubuntu 18.04 64.
 
-# Time to prepare your server
+# Step 2 - Time to prepare your server
 With most providers you will receive an email with your VPS login details. To access your server you will need software such as PuTTY. This goes for Windows and Mac users. For Linux you can just use terminal. 
 Windows and Mac users can download PuTTY here: [https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
-![](https://imgur.com/jUvzeBH)
+![](http://imgur.com/jUvzeBH)
+
+First thing you want to do after logging into your server is creating a non root user. This can be done by following the code below.
+
+`adduser <username>`
+
+You can replace Username with your service node name, this can be anything but for this guide we will use snode. Please see the code below.
+
+`adduser snode`
+
+You will now be prompted to enter the password for the new user created. Please don't use the root password here. Now that you have created a new user and give it a password we will go ahead giving the user admin privileges. 
+
+`usermod -aG sudo snode`
+
+`su - snode`
+
+Please close the session now and reopen. This time we will login to your VPS with the newly created user.
+Now that we have logged in with our new user, we will update the server packages. Please follow the code below
+
+`sudo apt update`
+
+Once it's complete we will fetch new versions of any packages on your server
+
+`sudo apt upgrade`
+
+If you get a prompt with options to select, please select **install the package maintainer’s version**
+
+Now that the system is up to date we can continue to the next steps.
+
+# Step 3 - Download the XtendCash binaries
+We will now start by downloading the latest binaries. Please follow the code below.
+
+`wget https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-linux64.tar.bz2`
+
+Now that we have download the latest binaries, we need to extract it.
+
+`tar -xvf xtendcash-linux64.tar.bz2`
+
+You will now see the files being extracted. After it completed we will go to the extracted folder.
+
+`cd xtendcash-linux64`
