@@ -78,12 +78,12 @@ Now you need to copy the text below and paste it into your new file
 `Description=xtendcashd service node`
 `After=network-online.target`
 
-`[Service]`
-`Type=simple`
-`User=snode`
-`ExecStart=/home/snode/xtendcash/xtendcashd --non-interactive --service-node`
-`Restart=always`
-`RestartSec=30s`
+`[Service]
+Type=simple
+User=snode
+ExecStart=/home/snode/xtendcash/xtendcashd --non-interactive --service-node
+Restart=always
+RestartSec=30s`
 
 `[Install]`
 `WantedBy=multi-user.target`
