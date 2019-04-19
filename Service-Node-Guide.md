@@ -58,7 +58,7 @@ Now that the system is up to date we can continue to the next steps.
 # Step 3 - Download the XtendCash binaries
 You will need to download the latest binaries. Please follow the code below.
 
-`wget https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-linux64.tar.bz2`
+`wget https://github.com/XtendCash/XtendCash/releases/download/v3.0.4/xtendcash-linux64.tar.bz2`
 
 Now that we have downloaded the latest binaries, we need to extract it.
 
@@ -79,7 +79,7 @@ Now you need to copy the text below and paste it into your new file
 
 
 ***
-[Unit]
+`[Unit]
 Description=xtendcashd service node
 After=network-online.target
 
@@ -91,8 +91,7 @@ Restart=always
 RestartSec=30s
 
 [Install]
-WantedBy=multi-user.target
-
+WantedBy=multi-user.target`
 
 **Please note:** You will need to change your username and location. Once completed you can save the file and exit(**CTRL+X -> Y -> ENTER.**)
 
@@ -114,9 +113,9 @@ Your daemon will now start the syncing process, now we can move on to the next s
 
 The wallet should not be run on your server. You should download the CLI wallet.
 
-Windows: [https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-win64.zip](https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-win64.zip)
+Windows: [https://github.com/XtendCash/XtendCash/releases/download/v3.0.4/xtendcash-win64.zip](https://github.com/XtendCash/XtendCash/releases/download/v3.0.4/xtendcash-win64.zip)
 
-Linux: [https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-linux64.tar.bz2](https://github.com/XtendCash/XtendCash/releases/download/v1.0.1/xtendcash-linux64.tar.bz2)
+Linux: [https://github.com/XtendCash/XtendCash/releases/download/v3.0.4/xtendcash-linux64.tar.bz2](https://github.com/XtendCash/XtendCash/releases/download/v3.0.4/xtendcash-linux64.tar.bz2)
 
 By now you should have the right amount of the collateral in your wallet and have your wallet public address. You can find it by typing `address` in the CLI.
 
@@ -124,7 +123,7 @@ By now you should have the right amount of the collateral in your wallet and hav
 
 If you are no longer logged in to your VPS server you should log in now. Please run the following command on your VPS to start registering your service node.
 
-`~/XtendCash/xtendcashd prepare_registration`
+`~/xtendcash-linux64/xtendcashd prepare_registration`
 
 The daemon will show you the staking requirement and prompt you with an input to clarify whether you are an individual staker or if you will be running a pool. Type y if you are. You will now be asked for your address. You need to input your public address. Make sure you are using the correct address!! If you agree that your address is correct you must now enter y.
 
@@ -134,7 +133,4 @@ The daemon will now give you a command to enter in your CLI wallet. You need to 
 
 Copy the command above into your CLI wallet and enter. You are now staking!!! Congratulations!!
 ***
-
 ***
-
-
