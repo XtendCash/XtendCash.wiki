@@ -1,8 +1,6 @@
 **XtendCash Service Node Guide**
 
-Service nodes are full 
-***
-nodes of the XtendCash Network, a full node becomes a service node when the owner locks away XTNC for a certain period of time. 
+Service nodes are full nodes of the XtendCash Network, a full node becomes a service node when the owner locks away XTNC for a certain period of time. 
 
 **IMPORTANT:** If you are running a service node you will need to stay up to date with the XtendCash network. If you run a service node, _**always**_ check if there is any new updates available on the network.
 
